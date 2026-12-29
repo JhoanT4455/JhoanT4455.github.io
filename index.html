@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jhoan Torres | Shopify developer and CRO specialist</title>
+<meta name="description" content="A/B tests, Shopify theme sections, QA and AI agents. Try the A/B test calculator.">
+<style>
+:root{--ink:#07080c;--text:#f4f5f8;--soft:#b9bdca;--line:#262a36;--lime:#c5ee4f}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ink);color:var(--text);font:17px/1.6 Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif}
+a{color:var(--lime)}a:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+header{min-height:78vh;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center;overflow:hidden}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.01em}
+header p{color:var(--soft);font-size:1.2rem;max-width:34ch;margin:20px 0 28px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border:1px solid var(--line);border-radius:8px;color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--lime);transform:translateY(-2px)}.btn.main{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:600}
+.bars{list-style:none;padding:0;margin-right:calc((min(1120px,100vw - 40px) - 100vw)/2)}
+.bars li{height:62px;display:flex;align-items:center;padding-left:22px;font-weight:600;margin-left:auto;background:var(--c);color:var(--t,#fff);animation:w 9s ease-in-out infinite;animation-delay:calc(var(--i)*-1.5s);width:78%}
+@keyframes w{0%,100%{width:62%}50%{width:98%}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;margin-bottom:12px}
+.lead{color:var(--soft);max-width:60ch;margin-bottom:32px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}legend{padding:0 8px;font-weight:600}
+label{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:8px 0;color:var(--soft)}
+.two{display:flex;gap:8px}.two input{width:104px}.two input+input{width:76px}
+input{width:130px;background:#11131b;color:var(--text);border:1px solid #6b7183;border-radius:6px;padding:9px 11px;font:inherit}
+output{display:block;border-radius:12px;padding:28px;background:var(--b,#11131b);color:var(--f,#fff);transition:background .3s;align-self:start}
+output strong{display:block;font-size:2.4rem;line-height:1.1;margin-bottom:10px}
+output dl{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin-top:20px}output dd{text-align:right;font-variant-numeric:tabular-nums}
+.repo{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
+.repo b{color:var(--lime)}.repo:hover b{text-decoration:underline}.repo span{color:var(--soft)}
+footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
+@media(max-width:760px){header,.calc{grid-template-columns:1fr}header{padding:56px 0;gap:40px;min-height:0}.bars li{height:48px}.repo{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){.bars li{animation:none}.btn,output{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div>
+    <h1>Jhoan Torres</h1>
+    <p>I build A/B tests and Shopify theme changes, and check them in real browsers before customers see them.</p>
+    <div class="links"><a class="btn main" href="#calculator">Try the A/B calculator</a><a class="btn" href="#funnel">Find the leak</a><a class="btn" href="https://github.com/JhoanT4455">GitHub</a><a class="btn" href="https://www.upwork.com/freelancers/~01779a0bcab24f74fc">Upwork</a></div>
+  </div>
+  <ul class="bars">
+    <li style="--i:0;--c:#e9b824;--t:#07080c">CRO</li><li style="--i:1;--c:#b83d16">Shopify</li><li style="--i:2;--c:#41122e">A/B tests</li>
+    <li style="--i:3;--c:#0b7560">QA</li><li style="--i:4;--c:#c5ee4f;--t:#07080c">AI agents</li><li style="--i:5;--c:#2456e6">Ads and video</li>
+  </ul>
+</header>
+<main>
+<section id="calculator"><div class="wrap">
+  <h2>Is there a winner?</h2>
+  <p class="lead">Write the visitors and orders of each version. The calculator checks the traffic split first, then the planned sample, and only then the result. Your numbers stay in your browser.</p>
+  <form class="calc">
+    <div>
+      <fieldset><legend>The plan</legend>
+        <label>Orders per 100 visitors today <input id="base" type="number" min="0.1" max="90" step="0.1" value="3"></label>
+        <label>Smallest lift you care about, in % <input id="lift" type="number" min="1" max="500" step="1" value="20"></label></fieldset>
+      <fieldset><legend>Version A</legend>
+        <label>Visitors <input id="av" type="number" min="1" value="14210"></label><label>Orders <input id="ao" type="number" min="0" value="426"></label></fieldset>
+      <fieldset><legend>Version B</legend>
+        <label>Visitors <input id="bv" type="number" min="1" value="14180"></label><label>Orders <input id="bo" type="number" min="0" value="511"></label></fieldset>
+    </div>
+    <output id="out" for="base lift av ao bv bo" aria-live="polite"></output>
+  </form>
+</div></section>
+<section id="funnel"><div class="wrap">
+  <h2>Which step costs you the most?</h2>
+  <p class="lead">Write last month's visitors at each step, and the share that you expect to continue. Take the target from your own best months.</p>
+  <form class="calc">
+    <div>
+      <fieldset><legend>The store</legend>
+        <label>Product page visitors <input id="f0" type="number" min="1" value="48000"></label>
+        <label>Average order value <input id="aov" type="number" min="1" step="0.01" value="62"></label></fieldset>
+      <fieldset><legend>Reached the step, and target in %</legend>
+        <label for="f1">Cart <span class="two"><input id="f1" type="number" min="1" value="3360"><input id="t1" aria-label="Cart target in %" type="number" min="1" max="100" step="0.1" value="9"></span></label>
+        <label for="f2">Checkout <span class="two"><input id="f2" type="number" min="1" value="1680"><input id="t2" aria-label="Checkout target in %" type="number" min="1" max="100" step="0.1" value="50"></span></label>
+        <label for="f3">Order <span class="two"><input id="f3" type="number" min="1" value="840"><input id="t3" aria-label="Order target in %" type="number" min="1" max="100" step="0.1" value="60"></span></label></fieldset>
+    </div>
+    <output id="leak" for="f0 f1 f2 f3 t1 t2 t3 aov" aria-live="polite"></output>
+  </form>
+</div></section>
+<section><div class="wrap">
+  <h2>One test, nine steps</h2>
+  <p class="lead">Client work stays private, so this is my own code. Each step of an A/B test has a repository.</p>
+  <a class="repo" href="https://github.com/JhoanT4455/store-promise-check"><b>store-promise-check</b><span>Find the problem. Lists the pages of a store that promise different things.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/review-themes"><b>review-themes</b><span>Listen to customers. What buyers complain about, in their own words.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/cro-toolkit"><b>cro-toolkit</b><span>Choose the test. Scores ideas by evidence and shows what a leak costs.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/variant-kit"><b>variant-kit</b><span>Build it. Applies a variant and undoes it without a trace, in TypeScript.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/ab-variant-qa"><b>ab-variant-qa</b><span>Check it. Flicker, wrong carts, early tracking and accessibility.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/consent-events"><b>consent-events</b><span>Measure it. Shop events that are complete, allowed and counted once.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/launch-guard"><b>launch-guard</b><span>Start it. Finds collisions before the start and damage after it, in Python.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/ab-test-math"><b>ab-test-math</b><span>Read it. The math behind the first calculator.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/cro-qa-playbook"><b>cro-qa-playbook</b><span>Write it down. Test card, bug report, result and weekly update.</span></a>
+</div></section>
+<section><div class="wrap">
+  <h2>Stores, agents and local businesses</h2>
+  <p class="lead">Theme code, speed, safe agents, small websites and banners.</p>
+  <a class="repo" href="https://github.com/JhoanT4455/cro-agent-skills"><b>cro-agent-skills</b><span>Eight skills for agents that review stores, check tests and read results.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/shopify-cro-sections"><b>shopify-cro-sections</b><span>Six theme sections in Liquid.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/theme-speed-check"><b>theme-speed-check</b><span>Finds the lines of a theme that slow the first view.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/order-agent-core"><b>order-agent-core</b><span>The rules that stop an AI sales agent from inventing prices.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/booking-core"><b>booking-core</b><span>The calendar rules behind a booking agent. No double bookings.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/site-from-data"><b>site-from-data</b><span>One data file becomes a fast page for a local business.</span></a>
+  <a class="repo" href="https://github.com/JhoanT4455/banner-in-code"><b>banner-in-code</b><span>HTML becomes an animated GIF and an MP4.</span></a>
+</div></section>
+</main>
+<footer><div class="wrap">Bogotá, Colombia. I work remote in English and Spanish. <a href="https://www.linkedin.com/in/jhoan-torres-834270307/">LinkedIn</a></div></footer>
+<script type="module">
+import { sampleSize, verdict } from './ab-test-math.js';
+import { funnelGaps } from './cro-toolkit.js';
+const $ = id => document.getElementById(id), num = id => Number($(id).value);
+const looks = { 'B wins': ['#0b7560', '#fff'], 'A wins': ['#b83d16', '#fff'], 'no winner': ['#41122e', '#fff'], 'keep running': ['#2456e6', '#fff'], invalid: ['#e9b824', '#07080c'] };
+const pct = n => (n * 100).toFixed(2) + '%';
+function show() {
+  const out = $('out');
+  try {
+    const needed = sampleSize({ baseline: num('base') / 100, lift: num('lift') / 100 });
+    const r = verdict({ visitors: num('av'), orders: num('ao') }, { visitors: num('bv'), orders: num('bo') }, { needed });
+    const [b, f] = looks[r.verdict];
+    out.style.setProperty('--b', b); out.style.setProperty('--f', f);
+    out.innerHTML = `<strong>${r.verdict[0].toUpperCase() + r.verdict.slice(1)}</strong>${r.reason}.<dl><dt>Visitors needed per version</dt><dd>${needed.toLocaleString('en')}</dd><dt>Rate A</dt><dd>${pct(r.rateA)}</dd><dt>Rate B</dt><dd>${pct(r.rateB)}</dd><dt>Lift</dt><dd>${r.lift === null ? 'not available' : pct(r.lift)}</dd><dt>p value</dt><dd>${r.pValue.toFixed(4)}</dd></dl>`;
+  } catch {
+    out.style.setProperty('--b', '#11131b'); out.style.setProperty('--f', '#fff');
+    out.innerHTML = '<strong>Check the numbers</strong>Use whole numbers. Orders cannot be higher than visitors.';
+  }
+}
+function paint(out, back, front, html) {
+  out.style.setProperty('--b', back); out.style.setProperty('--f', front); out.innerHTML = html;
+}
+const money = n => Math.round(n).toLocaleString('en');
+function showLeak() {
+  const out = $('leak');
+  try {
+    const steps = ['Product page', 'Cart', 'Checkout', 'Order'].map((name, i) => ({ name, count: num('f' + i), expected: i ? num('t' + i) / 100 : undefined }));
+    const gaps = funnelGaps(steps, { orderValue: num('aov') });
+    const rows = gaps.map(g => `<dt>${g.from} to ${g.to}</dt><dd>${(g.actual * 100).toFixed(1)}% of ${(g.expected * 100).toFixed(1)}%</dd>`).join('');
+    const [top] = gaps;
+    paint(out, top.worth ? '#b83d16' : '#0b7560', '#fff', (top.worth
+      ? `<strong>${top.from} to ${top.to}</strong>Up to ${money(top.worth)} more per month, if this step reaches its target and those visitors buy like the others.`
+      : '<strong>All steps reach the target</strong>Set a higher target, or work on the order value.') + `<dl>${rows}</dl>`);
+  } catch {
+    paint(out, '#11131b', '#fff', '<strong>Check the numbers</strong>Each step needs the same visitors as the step before, or fewer.');
+  }
+}
+for (const [id, run] of [['calculator', show], ['funnel', showLeak]]) {
+  const form = document.querySelector(`#${id} form`);
+  form.addEventListener('input', run);
+  form.addEventListener('submit', event => event.preventDefault());
+  run();
+}
+</script>
+</body>
+</html>

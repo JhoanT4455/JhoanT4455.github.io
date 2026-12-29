@@ -64,8 +64,11 @@ th:first-child,td:first-child{text-align:left;padding-left:0}tr:first-child th{f
 [hidden]{display:none!important}
 .repo{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
 .repo b{color:var(--lime)}.repo:hover b{text-decoration:underline}.repo span{color:var(--soft)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:32px}
+.skill{color:var(--text);text-decoration:none}.skill img{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:14px}
+.skill b{display:block;color:var(--lime);font-size:1.15rem}.skill:hover b{text-decoration:underline}.skill span{color:var(--soft)}
 footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
-@media(max-width:760px){output{padding:20px}header,.calc{grid-template-columns:minmax(0,1fr)}header{padding:56px 0;gap:40px;min-height:0}.bars li{height:48px}.repo{grid-template-columns:1fr;gap:4px}}
+@media(max-width:760px){.skills{grid-template-columns:1fr}output{padding:20px}header,.calc{grid-template-columns:minmax(0,1fr)}header{padding:56px 0;gap:40px;min-height:0}.bars li{height:48px}.repo{grid-template-columns:1fr;gap:4px}}
 @media(prefers-reduced-motion:reduce){.bars li{animation:none}.btn,output{transition:none}}
 </style>
 </head>
@@ -74,7 +77,7 @@ footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
   <div>
     <h1>Jhoan Torres</h1>
     <p>I build A/B tests and Shopify theme changes, and check them in real browsers before customers see them.</p>
-    <div class="links"><a class="btn main" href="#calculator">Try the A/B calculator</a><a class="btn" href="#funnel">Find the leak</a><a class="btn" href="https://github.com/JhoanT4455">GitHub</a><a class="btn" href="https://www.upwork.com/freelancers/~01779a0bcab24f74fc">Upwork</a></div>
+    <div class="links"><a class="btn main" href="#calculator">Try the A/B calculator</a><a class="btn" href="#funnel">Find the leak</a><a class="btn" href="#skills">Free AI skills</a><a class="btn" href="https://github.com/JhoanT4455">GitHub</a><a class="btn" href="https://www.upwork.com/freelancers/~01779a0bcab24f74fc">Upwork</a></div>
   </div>
   <ul class="bars">
     <li style="--i:0;--c:#e9b824;--t:#07080c">CRO</li><li style="--i:1;--c:#b83d16">Shopify</li><li style="--i:2;--c:#41122e">A/B tests</li>
@@ -133,6 +136,17 @@ footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
     </div>
     <output id="leak" for="f0 f1 f2 f3 t1 t2 t3 aov" aria-live="polite"></output>
   </form>
+</div></section>
+<section id="skills"><div class="wrap">
+  <h2>AI skills you can use today</h2>
+  <p class="lead">A skill teaches an AI agent, such as Claude, to do one job the same way every time. These three are free and live on Agensi, a marketplace for agent skills. Each one passed its security review.</p>
+  <div class="skills">
+    <a class="skill" href="https://www.agensi.io/skills/store-page-check-go-or-no-go-before-launch"><img src="skill-1.webp" width="960" height="540" loading="lazy" alt="Phone screen of a demo store with a wrong price and dummy text, marked NO GO"><b>Store Page Check</b><span>Is the page ready for visitors? It answers GO, NO GO or NOT PROVEN, with proof and three fixes.</span></a>
+    <a class="skill" href="https://www.agensi.io/skills/ad-promise-check-does-your-landing-page-keep-it"><img src="skill-2.webp" width="960" height="540" loading="lazy" alt="Cover of Ad Promise Check"><b>Ad Promise Check</b><span>Does the page keep what the ad says? It compares every price, code, date and claim.</span></a>
+    <a class="skill" href="https://www.agensi.io/skills/buyer-words-customer-reviews-to-product-page-text"><img src="skill-3.webp" width="960" height="540" loading="lazy" alt="Cover of Buyer Words"><b>Buyer Words</b><span>Turns customer reviews into product page text. Every line points to real reviews.</span></a>
+  </div>
+  <p class="lead">Does your team repeat a check by hand every week? I can build a skill for it, with tests and a clear list of what it cannot do.</p>
+  <div class="links"><a class="btn main" href="https://www.upwork.com/freelancers/~01779a0bcab24f74fc">Ask for a custom skill</a></div>
 </div></section>
 <section><div class="wrap">
   <h2>One test, nine steps</h2>

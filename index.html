@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jhoan Torres | Shopify developer and CRO specialist</title>
-<meta name="description" content="A/B tests, Shopify theme sections, QA and AI agents. Try the A/B test calculator.">
+<meta name="description" content="Shopify developer and CRO specialist. Plan and read an A/B test with a free calculator: sample size, split check, exact test, chance to win and money per month.">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://jhoant4455.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c5ee4f'/%3E%3Cpath d='M19 7v12a5 5 0 0 1-10 0' fill='none' stroke='%2307080c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jhoant4455.github.io/">
+<meta property="og:title" content="Jhoan Torres | Shopify developer and CRO specialist">
+<meta property="og:description" content="Plan and read an A/B test with a free calculator. A/B tests, Shopify theme sections, QA and AI agents.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jhoan Torres","url":"https://jhoant4455.github.io/","jobTitle":"Shopify developer and CRO specialist","address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"},"knowsAbout":["Shopify","Conversion rate optimization","A/B testing","Quality assurance"],"sameAs":["https://github.com/JhoanT4455","https://www.linkedin.com/in/jhoan-torres-834270307/","https://www.upwork.com/freelancers/~01779a0bcab24f74fc"]}</script>
 <style>
 :root{--ink:#07080c;--text:#f4f5f8;--soft:#b9bdca;--line:#262a36;--lime:#c5ee4f}
 *{box-sizing:border-box;margin:0}
@@ -23,7 +32,7 @@ header p{color:var(--soft);font-size:1.2rem;max-width:34ch;margin:20px 0 28px}
 section{padding:72px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;margin-bottom:12px}
 .lead{color:var(--soft);max-width:60ch;margin-bottom:32px}
-.calc{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px}.calc>*{min-width:0}
 fieldset{border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}legend{padding:0 8px;font-weight:600}
 label{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:8px 0;color:var(--soft)}
 .two{display:flex;gap:8px}.two input{width:104px}.two input+input{width:76px}
@@ -31,10 +40,32 @@ input{width:130px;background:#11131b;color:var(--text);border:1px solid #6b7183;
 output{display:block;border-radius:12px;padding:28px;background:var(--b,#11131b);color:var(--f,#fff);transition:background .3s;align-self:start}
 output strong{display:block;font-size:2.4rem;line-height:1.1;margin-bottom:10px}
 output dl{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin-top:20px}output dd{text-align:right;font-variant-numeric:tabular-nums}
+.top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:20px}.top label{margin:0}
+.tabs{display:flex;gap:8px}
+button,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:8px;background:none;padding:10px 18px;cursor:pointer}
+select{background:#11131b;color:var(--text);border-color:#6b7183;padding:9px 11px;max-width:100%}
+button:focus-visible,select:focus-visible,.scroll:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+.tabs [aria-selected=true]{background:var(--lime);color:var(--ink);border-color:var(--lime);font-weight:600}
+.vers{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px 10px;align-items:center;color:var(--soft)}.vers input{width:100%;min-width:0}.vers b{color:var(--text)}
+.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}output button{border-color:currentColor}
+.checks{list-style:none;padding:0;margin-top:18px}
+.checks li{display:grid;grid-template-columns:4.2em 1fr;gap:10px;padding:6px 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.checks b{text-transform:uppercase;font-size:.78rem;letter-spacing:.06em;line-height:2.1}
+.scroll{overflow-x:auto;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;font-variant-numeric:tabular-nums}
+caption{text-align:left;padding-bottom:6px;opacity:.85}
+th,td{text-align:right;padding:6px 8px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font-weight:400;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}tr:first-child th{font-size:.82rem;opacity:.85;white-space:normal;vertical-align:bottom}
+.hit td{background:rgb(197 238 79/.14);font-weight:600}
+.chip{display:inline-block;min-width:4.6em;text-align:center;padding:0 8px;border:1px solid currentColor;border-radius:99px;font-size:.78rem}
+.chip.fine{color:var(--lime)}.chip.medium{color:#8fc0ff}.chip.coarse{color:#f0c648}.chip.none{color:#ff9b7a}
+.note{font-size:.93rem;margin-top:12px}td small{font-size:.86em;opacity:.9}
+[hidden]{display:none!important}
 .repo{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--text)}
 .repo b{color:var(--lime)}.repo:hover b{text-decoration:underline}.repo span{color:var(--soft)}
 footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
-@media(max-width:760px){header,.calc{grid-template-columns:1fr}header{padding:56px 0;gap:40px;min-height:0}.bars li{height:48px}.repo{grid-template-columns:1fr;gap:4px}}
+@media(max-width:760px){output{padding:20px}header,.calc{grid-template-columns:minmax(0,1fr)}header{padding:56px 0;gap:40px;min-height:0}.bars li{height:48px}.repo{grid-template-columns:1fr;gap:4px}}
 @media(prefers-reduced-motion:reduce){.bars li{animation:none}.btn,output{transition:none}}
 </style>
 </head>
@@ -52,19 +83,39 @@ footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
 </header>
 <main>
 <section id="calculator"><div class="wrap">
-  <h2>Is there a winner?</h2>
-  <p class="lead">Write the visitors and orders of each version. The calculator checks the traffic split first, then the planned sample, and only then the result. Your numbers stay in your browser.</p>
-  <form class="calc">
+  <h2>Plan a test, then read it</h2>
+  <p class="lead">First the plan: how many visitors and how many weeks. Then the read: the calculator checks the traffic split, the planned sample and the days before it names a winner. Up to four versions. Your numbers stay in your browser.</p>
+  <div class="top">
+    <div class="tabs" role="tablist" aria-label="Calculator steps">
+      <button type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">1. Plan</button>
+      <button type="button" role="tab" id="tab-read" aria-controls="panel-read" aria-selected="true">2. Read</button>
+    </div>
+    <label>How strict <select id="rule">
+      <option value="strict">Strict: 95% confidence</option><option value="shop">Online shop: 90% confidence</option>
+      <option value="bar95">Chance to win: 95% bar</option><option value="bar80">Chance to win: 80% bar</option></select></label>
+  </div>
+  <form class="calc" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+    <div>
+      <fieldset><legend>Your store in a normal week</legend>
+        <label>Visitors per week <input id="wv" type="number" min="1" value="16800"></label>
+        <label>Orders per week <input id="wo" type="number" min="1" value="504"></label></fieldset>
+      <fieldset><legend>The test</legend>
+        <label>Smallest lift you care about, in % <input id="lift" type="number" min="1" max="500" step="1" value="15"></label>
+        <label>Versions, with the control <select id="k"><option>2</option><option>3</option><option>4</option></select></label></fieldset>
+    </div>
+    <output id="plan" aria-live="polite"></output>
+  </form>
+  <form class="calc" id="panel-read" role="tabpanel" aria-labelledby="tab-read">
     <div>
       <fieldset><legend>The plan</legend>
-        <label>Orders per 100 visitors today <input id="base" type="number" min="0.1" max="90" step="0.1" value="3"></label>
-        <label>Smallest lift you care about, in % <input id="lift" type="number" min="1" max="500" step="1" value="20"></label></fieldset>
-      <fieldset><legend>Version A</legend>
-        <label>Visitors <input id="av" type="number" min="1" value="14210"></label><label>Orders <input id="ao" type="number" min="0" value="426"></label></fieldset>
-      <fieldset><legend>Version B</legend>
-        <label>Visitors <input id="bv" type="number" min="1" value="14180"></label><label>Orders <input id="bo" type="number" min="0" value="511"></label></fieldset>
+        <label>Planned visitors per version <input id="need" type="number" min="1" value="24193"></label>
+        <label>Days the test ran <input id="days" type="number" min="1" value="21"></label>
+        <label>Average order value, optional <input id="aov2" type="number" min="0" step="0.01" value="55"></label></fieldset>
+      <fieldset><legend>Visitors and orders</legend>
+        <div class="vers" id="vers"></div>
+        <p class="act"><button type="button" id="add">Add a version</button><button type="button" id="del">Remove the last</button></p></fieldset>
     </div>
-    <output id="out" for="base lift av ao bv bo" aria-live="polite"></output>
+    <output id="out" aria-live="polite"></output>
   </form>
 </div></section>
 <section id="funnel"><div class="wrap">
@@ -110,28 +161,117 @@ footer{padding:40px 0;color:var(--soft);border-top:1px solid var(--line)}
 </main>
 <footer><div class="wrap">Bogotá, Colombia. I work remote in English and Spanish. <a href="https://www.linkedin.com/in/jhoan-torres-834270307/">LinkedIn</a></div></footer>
 <script type="module">
-import { sampleSize, verdict } from './ab-test-math.js';
+import { plan, weeksTable, verdictMany, bayesVerdict, chanceToWin, compareMany, detectableLift, moneyImpact, presets } from './ab-test-math.js';
 import { funnelGaps } from './cro-toolkit.js';
 const $ = id => document.getElementById(id), num = id => Number($(id).value);
-const looks = { 'B wins': ['#0b7560', '#fff'], 'A wins': ['#b83d16', '#fff'], 'no winner': ['#41122e', '#fff'], 'keep running': ['#2456e6', '#fff'], invalid: ['#e9b824', '#07080c'] };
+const looks = { 'A wins': ['#b83d16', '#fff'], 'no winner': ['#41122e', '#fff'], 'keep running': ['#2456e6', '#fff'], invalid: ['#e9b824', '#07080c'] };
+const RULES = {
+  strict: { label: 'Strict: 95% confidence', alpha: presets.strict.alpha, sides: 2 },
+  shop: { label: 'Online shop: 90% confidence', alpha: presets.shop.alpha, sides: 2 },
+  bar95: { label: 'Chance to win: 95% bar', bar: presets.strict.bar, alpha: 1 - presets.strict.bar, sides: 1 },
+  bar80: { label: 'Chance to win: 80% bar', bar: presets.shop.bar, alpha: 1 - presets.shop.bar, sides: 1 },
+};
+const NAMES = ['A, control', 'B', 'C', 'D'], FIELDS = ['rule', 'wv', 'wo', 'lift', 'k', 'need', 'days', 'aov2'];
+let versions = [[25200, 756], [25310, 868]], tab = 'read', planned = null, lastText = '', timer;
+const money = n => Math.round(n).toLocaleString('en');
 const pct = n => (n * 100).toFixed(2) + '%';
-function show() {
-  const out = $('out');
-  try {
-    const needed = sampleSize({ baseline: num('base') / 100, lift: num('lift') / 100 });
-    const r = verdict({ visitors: num('av'), orders: num('ao') }, { visitors: num('bv'), orders: num('bo') }, { needed });
-    const [b, f] = looks[r.verdict];
-    out.style.setProperty('--b', b); out.style.setProperty('--f', f);
-    out.innerHTML = `<strong>${r.verdict[0].toUpperCase() + r.verdict.slice(1)}</strong>${r.reason}.<dl><dt>Visitors needed per version</dt><dd>${needed.toLocaleString('en')}</dd><dt>Rate A</dt><dd>${pct(r.rateA)}</dd><dt>Rate B</dt><dd>${pct(r.rateB)}</dd><dt>Lift</dt><dd>${r.lift === null ? 'not available' : pct(r.lift)}</dd><dt>p value</dt><dd>${r.pValue.toFixed(4)}</dd></dl>`;
-  } catch {
-    out.style.setProperty('--b', '#11131b'); out.style.setProperty('--f', '#fff');
-    out.innerHTML = '<strong>Check the numbers</strong>Use whole numbers. Orders cannot be higher than visitors.';
-  }
-}
+const signed = n => (n < 0 ? '' : '+') + (n * 100).toFixed(1) + '%';
+const chance = c => (c > 0.999 ? 'over 99.9%' : c < 0.001 ? 'under 0.1%' : (c * 100).toFixed(1) + '%');
+const small = p => (p < 0.0001 ? 'under 0.0001' : p.toFixed(4));
+const range = pair => (pair ? ` (${signed(pair[0])} to ${signed(pair[1])})` : '');
 function paint(out, back, front, html) {
   out.style.setProperty('--b', back); out.style.setProperty('--f', front); out.innerHTML = html;
 }
-const money = n => Math.round(n).toLocaleString('en');
+function drawVersions() {
+  $('vers').innerHTML = '<span></span><span>Visitors</span><span>Orders</span>' + versions.map(([visitors, orders], i) =>
+    `<b>${NAMES[i]}</b><input aria-label="Version ${NAMES[i][0]} visitors" data-i="${i}" data-j="0" type="number" min="1" value="${visitors}"><input aria-label="Version ${NAMES[i][0]} orders" data-i="${i}" data-j="1" type="number" min="0" value="${orders}">`).join('');
+  $('add').disabled = versions.length > 3; $('del').disabled = versions.length < 3;
+}
+function pick(name) {
+  tab = name;
+  for (const each of ['plan', 'read']) {
+    $('tab-' + each).setAttribute('aria-selected', each === name); $('tab-' + each).tabIndex = each === name ? 0 : -1;
+    $('panel-' + each).hidden = each !== name;
+  }
+}
+function showPlan() {
+  const out = $('plan');
+  try {
+    const { alpha, sides } = RULES[$('rule').value], count = num('k'), lift = num('lift') / 100;
+    const weeklyVisitors = num('wv'), weeklyOrders = num('wo');
+    const made = plan({ baseline: weeklyOrders / weeklyVisitors, lift, dailyVisitors: weeklyVisitors / 7, versions: count, alpha, sides });
+    const rows = weeksTable({ weeklyVisitors, weeklyOrders, versions: count, alpha, sides });
+    const first = rows.findIndex(row => row.detectableLift !== null && row.detectableLift <= lift);
+    planned = { needed: made.perVersion[0], versions: count };
+    paint(out, '#11131b', '#fff', `<strong>${made.weeks} weeks</strong>${money(made.perVersion[0])} visitors per version, ${money(made.total)} in total. That is ${made.days} days of your traffic. A test runs in full weeks, and at least two.` +
+      '<div class="scroll" tabindex="0" role="region" aria-label="Week by week"><table><caption>What each week of running can find</caption><tr><th>Weeks</th><th>Visitors per version</th><th>Smallest lift it can find</th></tr>' +
+      rows.map((row, i) => `<tr${i === first ? ' class="hit"' : ''}><td>${row.weeks}</td><td>${money(row.visitorsPerVersion)}</td><td>${row.detectableLift === null ? 'nothing' : signed(row.detectableLift)} <span class="chip ${row.band}">${row.band}</span></td></tr>`).join('') +
+      `</table></div><p class="note">${first < 0 ? `Six weeks are not enough to find a lift of ${signed(lift)}. Test a bigger change, or fewer versions.` : `The marked week is the first one that can find a lift of ${signed(lift)}. A smaller lift stays hidden.`} Fine finds lifts under 5%, medium under 10%, coarse only bigger ones.</p><p class="act"><button type="button" id="use">Read a test with this plan</button></p>`);
+  } catch {
+    planned = null;
+    paint(out, '#11131b', '#fff', '<strong>Check the numbers</strong>Orders per week must be above zero and below the visitors. The lift must be above zero.');
+  }
+}
+function showRead() {
+  const out = $('out');
+  try {
+    const rule = RULES[$('rule').value], groups = versions.map(([visitors, orders]) => ({ visitors, orders })), many = groups.length > 2;
+    const days = $('days').value === '' ? undefined : num('days'), test = { needed: num('need'), days };
+    const read = rule.bar ? bayesVerdict(groups, { ...test, bar: rule.bar }) : verdictMany(groups, { ...test, alpha: rule.alpha });
+    const tests = rule.bar ? compareMany(groups[0], groups.slice(1)) : read.versions;
+    const chances = rule.bar ? read.versions : chanceToWin(groups);
+    const lines = groups.map((group, i) => {
+      const row = tests[i - 1], odds = chances[i];
+      return [NAMES[i], pct(group.orders / group.visitors), ...(i ? [
+        row.lift === null ? 'no orders in A' : signed(row.lift) + range(rule.bar ? odds.liftInterval : row.liftInterval),
+        small(row.adjustedP), chance(odds.chanceToBeatControl)] : ['', '', '']), ...(many ? [chance(odds.chanceToBeBest)] : [])];
+    });
+    const heads = ['Version', 'Rate', 'Lift against A', 'p value', 'Chance to beat A', ...(many ? ['Chance to be best'] : [])];
+    const notes = [`The p value${many ? `s are from the exact test, corrected for ${groups.length - 1} comparisons` : ' is from the exact test'}.`];
+    if (rule.bar && !many) notes.push(`A bar of ${rule.bar * 100}% means: when the new version changes nothing, it is still named the winner in about 1 test of ${Math.round(1 / (1 - rule.bar))}.`);
+    try {
+      const find = detectableLift({ baseline: groups[0].orders / groups[0].visitors, visitors: Math.min(...groups.map(group => group.visitors)), versions: groups.length, alpha: rule.alpha, sides: rule.sides });
+      if (find !== null) notes.push(`This sample can find lifts of ${signed(find)} or more. A smaller lift can be real and still read as no winner.`);
+    } catch { /* a control with no orders has no lift to find */ }
+    const value = num('aov2');
+    if (!['invalid', 'keep running'].includes(read.verdict) && value > 0 && days) {
+      const rate = group => group.orders / group.visitors;
+      const shown = read.best > 0 ? read.best : groups.reduce((top, group, i) => (i && rate(group) > rate(groups[top]) ? i : top), 1);
+      const worth = moneyImpact(groups[0], groups[shown], { orderValue: value, alpha: rule.bar ? 0.05 : rule.alpha, monthlyVisitors: (groups.reduce((sum, group) => sum + group.visitors, 0) / days) * 30 });
+      notes.push(`If ${NAMES[shown][0]} goes live for all visitors: ${money(worth.perMonth.low)} to ${money(worth.perMonth.high)} per month in order value, ${money(worth.perMonth.measured)} measured. ${worth.perMonth.low < 0 ? 'The range crosses zero, so it can also cost money. ' : ''}Chance of a loss: ${chance(worth.chanceOfLoss)}.`);
+    }
+    lastText = [`A/B test read. Rule: ${rule.label}.`, `Verdict: ${read.verdict}. ${read.reason}.`,
+      `Checks: ${read.checks.map(item => `${item.name} ${item.status}`).join(', ')}.`,
+      ...groups.map((group, i) => `${NAMES[i]}: ${money(group.visitors)} visitors, ${money(group.orders)} orders, rate ${lines[i][1]}` +
+        (i ? `, lift ${lines[i][2]}, p ${lines[i][3]}, chance to beat A ${lines[i][4]}` : '')), ...notes].join('\n');
+    const [back, front] = looks[read.verdict] ?? ['#0b7560', '#fff'];
+    paint(out, back, front, `<strong>${read.verdict[0].toUpperCase() + read.verdict.slice(1)}</strong>${read.reason}.` +
+      `<ul class="checks">${read.checks.map(item => `<li><b>${item.status}</b><span>${item.message}</span></li>`).join('')}</ul>` +
+      `<div class="scroll" tabindex="0" role="region" aria-label="Numbers per version"><table><tr>${heads.map(head => `<th scope="col">${head}</th>`).join('')}</tr>` +
+      lines.map(cells => `<tr>${cells.map((cell, i) => (i ? `<td>${cell.replace(/ (\(.+\))$/, '<br><small>$1</small>')}</td>` : `<th scope="row">${cell}</th>`)).join('')}</tr>`).join('') + '</table></div>' +
+      notes.map(note => `<p class="note">${note}</p>`).join('') +
+      '<p class="act"><button type="button" id="copy">Copy the result</button><button type="button" id="link">Copy the link</button><span id="said" role="status"></span></p>');
+  } catch {
+    lastText = '';
+    paint(out, '#11131b', '#fff', '<strong>Check the numbers</strong>Use whole numbers. Orders cannot be higher than visitors. The planned visitors and the days must be above zero.');
+  }
+}
+function link() {
+  const query = new URLSearchParams(FIELDS.map(id => [id, $(id).value]));
+  query.set('tab', tab); query.set('v', versions.map(pair => pair.join('-')).join('.'));
+  return `${location.origin}${location.pathname}#${query}`;
+}
+function restore() {
+  const query = new URLSearchParams(location.hash.slice(1));
+  const saved = (query.get('v') ?? '').split('.').slice(0, 4).map(text => text.split('-').map(Number));
+  if (saved.length < 2 || !saved.every(pair => pair.length === 2 && pair.every(Number.isFinite))) return;
+  versions = saved;
+  for (const id of FIELDS) if (query.has(id)) $(id).value = query.get(id);
+  if (!RULES[$('rule').value]) $('rule').value = 'strict';
+  if (!$('k').value) $('k').value = '2';
+  pick(query.get('tab') === 'plan' ? 'plan' : 'read');
+  $('calculator').scrollIntoView();
+}
 function showLeak() {
   const out = $('leak');
   try {
@@ -146,12 +286,38 @@ function showLeak() {
     paint(out, '#11131b', '#fff', '<strong>Check the numbers</strong>Each step needs the same visitors as the step before, or fewer.');
   }
 }
-for (const [id, run] of [['calculator', show], ['funnel', showLeak]]) {
-  const form = document.querySelector(`#${id} form`);
-  form.addEventListener('input', run);
-  form.addEventListener('submit', event => event.preventDefault());
-  run();
-}
+const calculator = $('calculator');
+calculator.addEventListener('input', event => {
+  const { i, j } = event.target.dataset;
+  if (i !== undefined) versions[i][j] = Number(event.target.value);
+  showPlan(); clearTimeout(timer); timer = setTimeout(showRead, 150);
+});
+calculator.addEventListener('click', async event => {
+  const { id } = event.target;
+  if (id === 'tab-plan' || id === 'tab-read') pick(id.slice(4));
+  if (id === 'add' && versions.length < 4) versions.push([...versions.at(-1)]);
+  if (id === 'del' && versions.length > 2) versions.pop();
+  if (id === 'use' && planned) {
+    $('need').value = planned.needed;
+    while (versions.length < planned.versions) versions.push([...versions.at(-1)]);
+    versions.length = planned.versions;
+    pick('read'); $('tab-read').focus();
+  }
+  if (id === 'add' || id === 'del' || id === 'use') { drawVersions(); showRead(); }
+  if (id === 'copy' || id === 'link') {
+    try { await navigator.clipboard.writeText(id === 'copy' ? `${lastText}\n${link()}` : link()); $('said').textContent = 'Copied.'; }
+    catch { $('said').textContent = 'Copy is blocked here.'; }
+  }
+});
+document.querySelector('.tabs').addEventListener('keydown', event => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  pick(tab === 'plan' ? 'read' : 'plan'); $('tab-' + tab).focus();
+});
+$('funnel').addEventListener('input', showLeak);
+for (const form of document.forms) form.addEventListener('submit', event => event.preventDefault());
+const start = () => { restore(); drawVersions(); showPlan(); showRead(); };
+addEventListener('hashchange', start);
+start(); showLeak();
 </script>
 </body>
 </html>
